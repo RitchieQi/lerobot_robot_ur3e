@@ -6,5 +6,7 @@ Requires-Python: >=3.12
 Requires-Dist: lerobot>=0.7.1
 Requires-Dist: ur_rtde>=1.6.0
 Requires-Dist: numpy
+Requires-Dist: eclipse-zenoh<1.11.0,>=1.9.0
+Requires-Dist: msgpack<2.0.0,>=1.1.0
 Provides-Extra: test
 Requires-Dist: pytest; extra == "test"
