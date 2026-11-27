@@ -1,0 +1,30 @@
+# Bimanual OMX leaders -> two UR3e + Robotiq 2F-85.
+#   lerobot-teleoperate --config_path=configs/bi_teleop.yaml
+# (lerobot-calibrate takes a single device and no fps: use configs/bi_calibrate.yaml for it.)
+# Any field can still be overridden on the command line, e.g. --robot.left_arm_config.dry_run=true
+fps: 30
+
+robot:
+  type: bi_ur3e_follower
+  id: ur3e_bi
+  left_arm_config:
+    robot_ip: 192.168.1.102          # <- left UR3e
+    max_joint_speed_dps: 30          # start slow; raise once both arms track cleanly
+    catchup_speed_dps: 10
+    # joint_limits_deg: {base: [-270, 90]}
+  right_arm_config:
+    robot_ip: 192.168.1.101          # <- right UR3e
+    max_joint_speed_dps: 30
+    catchup_speed_dps: 10
+
+teleop:
+  type: bi_omx_leader_ur
+  id: omx_bi                         # calibration files: omx_bi_left*, omx_bi_right*
+  left_arm_config:
+    port: /dev/omx_leader_left
+    # Pose of the LEFT UR3e that you mirror on the left leader during calibration. Applied at
+    # runtime, so it must be right HERE (bi_calibrate.yaml only needs ports + id):
+    ur_reference_deg: {base: 0, shoulder: -90, elbow: 90, wrist_1: -90, wrist_2: -90, wrist_3: 0}
+  right_arm_config:
+    port: /dev/omx_leader_right
+    ur_reference_deg: {base: 0, shoulder: -90, elbow: 90, wrist_1: -90, wrist_2: -90, wrist_3: 0}

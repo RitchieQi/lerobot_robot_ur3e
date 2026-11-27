@@ -1,0 +1,13 @@
+pyproject.toml
+src/lerobot_robot_ur3e/__init__.py
+src/lerobot_robot_ur3e/config_omx_leader_ur.py
+src/lerobot_robot_ur3e/config_ur3e_follower.py
+src/lerobot_robot_ur3e/joints.py
+src/lerobot_robot_ur3e/omx_leader_ur.py
+src/lerobot_robot_ur3e/robotiq_gripper.py
+src/lerobot_robot_ur3e/ur3e_follower.py
+src/lerobot_robot_ur3e.egg-info/PKG-INFO
+src/lerobot_robot_ur3e.egg-info/SOURCES.txt
+src/lerobot_robot_ur3e.egg-info/dependency_links.txt
+src/lerobot_robot_ur3e.egg-info/requires.txt
+src/lerobot_robot_ur3e.egg-info/top_level.txt

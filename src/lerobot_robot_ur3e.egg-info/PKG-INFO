@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: lerobot_robot_ur3e
+Version: 0.1.0
+Summary: LeRobot plugin: UR3e + Robotiq 2F-85 follower, driven by an OMX leader
+Requires-Python: >=3.12
+Requires-Dist: lerobot>=0.7.1
+Requires-Dist: ur_rtde>=1.6.0
+Requires-Dist: numpy
+Provides-Extra: test
+Requires-Dist: pytest; extra == "test"

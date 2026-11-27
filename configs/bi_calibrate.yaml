@@ -1,0 +1,10 @@
+# Calibrates both OMX leaders, left first (each asks you to mirror its UR3e's reference pose, then
+# squeeze its gripper trigger).   lerobot-calibrate --config_path=configs/bi_calibrate.yaml
+# Keep id and ports identical to configs/bi_teleop.yaml: the calibration files are found by id.
+teleop:
+  type: bi_omx_leader_ur
+  id: omx_bi
+  left_arm_config:
+    port: /dev/omx_leader_left
+  right_arm_config:
+    port: /dev/omx_leader_right
