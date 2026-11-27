@@ -1,0 +1,16 @@
+fps: 30
+
+robot:
+  type: bi_ur3e_follower
+  id: ur3e_bi
+  left_arm_config:
+    robot_ip: 192.168.1.102          # <- left UR3e
+    max_joint_speed_dps: 30          # start slow; raise once both arms track cleanly
+    catchup_speed_dps: 10
+  right_arm_config:
+    robot_ip: 192.168.1.103          # <- right UR3e
+    max_joint_speed_dps: 30
+    catchup_speed_dps: 10
+
+teleop:
+  type: remote_teleop

@@ -1,0 +1,10 @@
+fps: 60
+teleop:
+  type: bi_omx_leader_ur
+  id: omx_bi                         # calibration files omx_bi_left*, omx_bi_right*
+  left_arm_config:
+    port: /dev/omx_leader_left
+    ur_reference_deg: {base: 0, shoulder: -90, elbow: 90, wrist_1: -90, wrist_2: -90, wrist_3: 0}
+  right_arm_config:
+    port: /dev/omx_leader_right
+    ur_reference_deg: {base: 0, shoulder: -90, elbow: 90, wrist_1: -90, wrist_2: -90, wrist_3: 0}
